@@ -1,0 +1,70 @@
+Create a professional **Discord ticket system bot using Node.js and discord.js v14** for a hosting server called **DiorNodes**. The bot must run on **Replit** and use prefix `.`.
+
+Main command to create the ticket panel must be:
+
+`.panel create1`
+
+When this command is used, the bot should send a **professional support ticket panel embed** similar to hosting company ticket systems.
+
+Embed should contain:
+
+* Title: "DiorNodes - Support Ticket"
+* Description explaining users should only open tickets if necessary.
+* A **Rules section** (be patient, answer questions, respect moderators).
+* A **Support timing section**.
+
+Below the embed add a **dropdown select menu**.
+
+The dropdown must contain **exactly three ticket categories** and the bot must automatically create **three server channel categories if they do not exist**.
+
+Create these categories automatically:
+
+1. **Billing Tickets**
+2. **Support Tickets**
+3. **Reward Tickets**
+
+Dropdown options:
+
+• Billing
+• General Support / Help
+• Reward Claim
+
+When a user selects an option, create a ticket channel inside the correct category.
+
+Billing → create channel inside **Billing Tickets**
+General Support → create channel inside **Support Tickets**
+Reward Claim → create channel inside **Reward Tickets**
+
+Channel name format:
+`ticket-username`
+
+Ticket channel permissions:
+
+* visible to the ticket creator
+* visible to admins/moderators
+* hidden from other users.
+
+Ticket management commands:
+
+`.close` → close ticket
+`.rename <name>` → rename ticket
+`.add @user` → add user to ticket
+`.remove @user` → remove user from ticket
+`.delete` → delete ticket channel
+
+Additional bot commands:
+
+`.calc <math expression>`
+`.ping`
+`.price` (show DiorNodes hosting plans)
+`.panel` (send hosting panel link)
+`.website` (send DiorNodes website link)
+`.status streaming/listening/watching` (change bot status)
+
+Code requirements:
+
+* Use **discord.js v14**
+* Everything in **one file (index.js)**
+* Include comments explaining where to place the bot token
+* Must run correctly in **Replit Node.js environment**
+* Code should be clean and well structured.
